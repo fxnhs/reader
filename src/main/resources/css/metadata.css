@@ -1,0 +1,115 @@
+/* metadata.css - 元数据查看界面样式 */
+
+.root {
+    -fx-font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* 区域容器样式 */
+.section-container {
+    -fx-padding: 15;
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #e9ecef;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 5 0;
+    -fx-border-color: #3498db;
+    -fx-border-width: 0 0 2 0;
+}
+
+/* 字段标签样式 */
+.field-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #555;
+    -fx-min-width: 80;
+}
+
+.field-value {
+    -fx-text-fill: #333;
+    -fx-wrap-text: true;
+}
+
+/* 按钮样式 */
+.action-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-padding: 8 15 8 15;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.action-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.close-button {
+    -fx-background-color: #95a5a6;
+    -fx-text-fill: white;
+    -fx-padding: 8 15 8 15;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.close-button:hover {
+    -fx-background-color: #7f8c8d;
+}
+
+/* 文本区域样式 */
+.description-area, .keywords-area {
+    -fx-background-color: white;
+    -fx-border-color: #ddd;
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 8;
+}
+
+.description-area .content, .keywords-area .content {
+    -fx-background-color: white;
+}
+
+/* 滚动条样式 */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: #f1f1f1;
+    -fx-border-color: transparent;
+    -fx-background-radius: 2;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #c1c1c1;
+    -fx-background-radius: 2;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #a8a8a8;
+}
+
+/* 响应式设计 */
+@media screen and (max-width: 600px) {
+    .section-container {
+        -fx-padding: 10;
+    }
+
+    .field-label {
+        -fx-min-width: 60;
+    }
+}

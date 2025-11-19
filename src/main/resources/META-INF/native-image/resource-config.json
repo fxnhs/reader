@@ -1,0 +1,67 @@
+{
+  "resources":{
+  "includes":[
+    {
+      "pattern":"\\QMETA-INF/maven/org.xerial/sqlite-jdbc/pom.properties\\E"
+    }, 
+    {
+      "pattern":"\\QMETA-INF/services/java.sql.Driver\\E"
+    }, 
+    {
+      "pattern":"\\QMETA-INF/services/javax.imageio.spi.ImageInputStreamSpi\\E"
+    }, 
+    {
+      "pattern":"\\QMETA-INF/services/javax.imageio.spi.ImageOutputStreamSpi\\E"
+    }, 
+    {
+      "pattern":"\\QMETA-INF/services/javax.imageio.spi.ImageReaderSpi\\E"
+    }, 
+    {
+      "pattern":"\\QMETA-INF/services/javax.imageio.spi.ImageWriterSpi\\E"
+    }, 
+    {
+      "pattern":"\\QMETA-INF/services/org.slf4j.spi.SLF4JServiceProvider\\E"
+    }, 
+    {
+      "pattern":"\\Qdtd/www.daisy.org/z3986/2005/ncx-2005-1.dtd\\E"
+    }, 
+    {
+      "pattern":"\\Qorg/apache/fontbox/cmap/Identity-H\\E"
+    }, 
+    {
+      "pattern":"\\Qorg/sqlite/native/Linux/x86_64/libsqlitejdbc.so\\E"
+    }, 
+    {
+      "pattern":"\\Qsqlite-jdbc.properties\\E"
+    },
+    {
+      "pattern": ".*\\.jpg$"
+    },
+    {
+      "pattern": ".*\\.jpeg$"
+    },
+    {
+      "pattern": ".*\\.png$"
+    },
+    {
+      "pattern": ".*\\.gif$"
+    },
+    {
+      "pattern": "com/sun/javafx/image/.*"
+    }
+  ]},
+  "bundles":[
+    {
+      "name":"com.sun.javafx.tk.quantum.QuantumMessagesBundle",
+      "locales":[""]
+    }, 
+    {
+      "name":"com/sun/javafx/scene/control/skin/resources/controls",
+      "locales":[""]
+    }, 
+    {
+      "name":"sun.awt.resources.awt",
+      "classNames":["sun.awt.resources.awt"]
+    }
+  ]
+}

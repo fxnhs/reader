@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+
+<?import java.net.URL?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<VBox xmlns="http://javafx.com/javafx/11.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.workshoplibrary.controller.MetadataViewController"
+      spacing="20" style="-fx-padding: 20; -fx-background-color: white;"
+      prefWidth="800" prefHeight="600">
+
+    <stylesheets>
+        <URL value="@../css/metadata.css" />
+    </stylesheets>
+
+    <!-- 标题栏 -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <FontIcon iconLiteral="fa-themeisle" iconSize="18" iconColor="#3b82f6"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="复制" onAction="#copyMetadata" styleClass="action-button"/>
+        <Button text="关闭" onAction="#closeDialog" styleClass="close-button"/>
+    </HBox>
+
+    <ScrollPane fitToWidth="true" vbarPolicy="ALWAYS">
+        <VBox spacing="25" style="-fx-padding: 0 10 20 10;">
+
+            <!-- 基本信息区域 -->
+            <VBox spacing="15" styleClass="section-container">
+                <FontIcon iconLiteral="fa-list-alt" iconSize="18" iconColor="#3b82f6"/>
+                <HBox spacing="20">
+                    <!-- 封面图片 -->
+                    <ImageView fx:id="coverImageView" fitWidth="120" fitHeight="160"
+                               style="-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0, 0, 2);"/>
+
+                    <!-- 文本信息 -->
+                    <GridPane hgap="10" vgap="8" style="-fx-padding: 5;">
+                        <Label text="标题:" styleClass="field-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <Label fx:id="titleLabel" styleClass="field-value" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="作者:" styleClass="field-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <Label fx:id="authorLabel" styleClass="field-value" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="出版商:" styleClass="field-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <Label fx:id="publisherLabel" styleClass="field-value" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                        <Label text="ISBN:" styleClass="field-label" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                        <Label fx:id="isbnLabel" styleClass="field-value" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                        <Label text="出版日期:" styleClass="field-label" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                        <Label fx:id="publishDateLabel" styleClass="field-value" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                        <Label text="体裁:" styleClass="field-label" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                        <Label fx:id="genreLabel" styleClass="field-value" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                        <Label text="语言:" styleClass="field-label" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                        <Label fx:id="languageLabel" styleClass="field-value" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+                    </GridPane>
+                </HBox>
+
+                <!-- 描述区域 -->
+                <VBox spacing="5">
+                    <Label text="描述:" styleClass="field-label"/>
+                    <TextArea fx:id="DescriptionArea" editable="false" wrapText="true"
+                              prefRowCount="3" styleClass="description-area"/>
+                </VBox>
+            </VBox>
+
+            <!-- 文件信息区域 -->
+            <VBox spacing="15" styleClass="section-container">
+                <FontIcon iconLiteral="fa-files-o" iconSize="18" iconColor="#3b82f6"/>
+                <GridPane hgap="15" vgap="8">
+                    <Label text="文件格式:" styleClass="field-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <Label fx:id="fileFormatLabel" styleClass="field-value" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                    <Label text="文件大小:" styleClass="field-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <Label fx:id="fileSizeLabel" styleClass="field-value" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                    <Label text="文件路径:" styleClass="field-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <Label fx:id="filePathLabel" styleClass="field-value" wrapText="true"
+                           GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                    <Label text="压缩:" styleClass="field-label" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                    <Label fx:id="compressionLabel" styleClass="field-value" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                    <Label text="加密:" styleClass="field-label" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                    <Label fx:id="encryptionLabel" styleClass="field-value" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                    <Label text="字符编码:" styleClass="field-label" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                    <Label fx:id="characterSetLabel" styleClass="field-value" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                </GridPane>
+            </VBox>
+
+            <!-- 阅读统计区域 -->
+            <VBox spacing="15" styleClass="section-container">
+                <FontIcon iconLiteral="fa-bar-chart-o" iconSize="18" iconColor="#3b82f6"/>
+                <GridPane hgap="15" vgap="8">
+                    <Label text="总页数:" styleClass="field-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <Label fx:id="totalPagesLabel" styleClass="field-value" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                    <Label text="当前页码:" styleClass="field-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <Label fx:id="currentPageLabel" styleClass="field-value" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                    <Label text="阅读进度:" styleClass="field-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <Label fx:id="progressLabel" styleClass="field-value" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                    <Label text="阅读次数:" styleClass="field-label" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                    <Label fx:id="readCountLabel" styleClass="field-value" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                    <Label text="阅读时间:" styleClass="field-label" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                    <Label fx:id="readingTimeLabel" styleClass="field-value" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                    <Label text="首次阅读:" styleClass="field-label" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                    <Label fx:id="firstReadLabel" styleClass="field-value" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                    <Label text="最后阅读:" styleClass="field-label" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                    <Label fx:id="lastReadLabel" styleClass="field-value" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+                </GridPane>
+            </VBox>
+
+            <!-- 扩展信息区域 -->
+            <VBox spacing="15" styleClass="section-container">
+                <FontIcon iconLiteral="fa-gears" iconSize="18" iconColor="#3b82f6"/>
+
+                <VBox spacing="10">
+                    <Label text="关键词:" styleClass="field-label"/>
+                    <TextArea fx:id="keywordsArea" editable="false" wrapText="true"
+                              prefRowCount="2" styleClass="keywords-area"/>
+                </VBox>
+
+                <GridPane hgap="15" vgap="8">
+                    <Label text="来源:" styleClass="field-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <Label fx:id="sourceLabel" styleClass="field-value" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                    <Label text="版权信息:" styleClass="field-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <Label fx:id="rightsLabel" styleClass="field-value" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                    <Label text="标识符:" styleClass="field-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <Label fx:id="identifierLabel" styleClass="field-value" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                </GridPane>
+
+                <VBox spacing="10">
+                    <Label text="扩展元数据:" styleClass="field-label"/>
+                    <GridPane fx:id="extendedMetadataGrid" hgap="10" vgap="5"
+                              style="-fx-padding: 10; -fx-background-color: #f8f9fa; -fx-border-radius: 5;"/>
+                </VBox>
+            </VBox>
+        </VBox>
+    </ScrollPane>
+</VBox>

@@ -1,0 +1,170 @@
+/* dark-reader.css - 暗黑主题 */
+.root {
+    -fx-font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    -fx-font-size: 13px;
+    -fx-accent: #60a5fa;
+    -fx-background-color: #1f2937;
+    -fx-text-fill: #f9fafb;
+}
+
+/* === 主容器样式 === */
+.modern-reader-container {
+    -fx-background-color: #1f2937;
+}
+
+.border-pane {
+    -fx-background-color: #1f2937;
+}
+
+/* === 工具栏样式 === */
+.tool-bar {
+    -fx-background-color: linear-gradient(to bottom, #374151, #4b5563);
+    -fx-border-color: #6b7280;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 8px;
+}
+
+.tool-bar .button {
+    -fx-background-color: #4b5563;
+    -fx-text-fill: #f9fafb;
+    -fx-border-color: #6b7280;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 6px 12px;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+
+.tool-bar .button:hover {
+    -fx-background-color: #6b7280;
+    -fx-border-color: #9ca3af;
+}
+
+.tool-bar .button.primary {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-border-color: #2563eb;
+}
+
+.tool-bar .button.primary:hover {
+    -fx-background-color: #2563eb;
+}
+
+/* === 内容区域 === */
+.stack-pane {
+    -fx-background-color: #374151;
+}
+
+.content-pane {
+    -fx-background-color: #4b5563;
+    -fx-alignment: center;
+    -fx-padding: 20px;
+}
+
+/* === 进度条样式 === */
+.progress-bar {
+    -fx-accent: #60a5fa;
+    -fx-background-color: #374151;
+    -fx-pref-height: 6px;
+}
+
+.progress-bar .track {
+    -fx-background-color: #6b7280;
+    -fx-background-radius: 3px;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #60a5fa;
+    -fx-background-radius: 3px;
+}
+
+/* === 标签样式 === */
+.label {
+    -fx-text-fill: #f9fafb;
+}
+
+.label.zoom-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 8px;
+}
+
+.label.status-label {
+    -fx-text-fill: #d1d5db;
+    -fx-font-size: 11px;
+}
+
+.label.book-title {
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+}
+
+.label.file-info {
+    -fx-text-fill: #d1d5db;
+    -fx-font-size: 11px;
+}
+
+/* === 输入框样式 === */
+.text-field {
+    -fx-background-color: #4b5563;
+    -fx-text-fill: #f9fafb;
+    -fx-border-color: #6b7280;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 4px 8px;
+    -fx-font-size: 12px;
+}
+
+.text-field:focused {
+    -fx-border-color: #60a5fa;
+}
+
+.text-field .prompt-text {
+    -fx-fill: #9ca3af;
+}
+
+/* === 目录面板 === */
+.vbox.toc-panel {
+    -fx-background-color: #374151;
+    -fx-border-color: #6b7280;
+    -fx-border-width: 0 1px 0 0;
+    -fx-padding: 10px;
+}
+
+/* === 状态栏 === */
+.hbox.status-bar {
+    -fx-background-color: #374151;
+    -fx-border-color: #6b7280;
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: 6px 12px;
+}
+
+/* === 分隔符 === */
+.separator {
+    -fx-background-color: #6b7280;
+}
+
+/* === 滚动条样式 === */
+.scroll-bar {
+    -fx-background-color: #374151;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #6b7280;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #9ca3af;
+}
+
+/* === 响应式设计 === */
+@media screen and (max-width: 768px) {
+    .tool-bar {
+        -fx-padding: 6px;
+    }
+
+    .tool-bar .button {
+        -fx-padding: 4px 8px;
+        -fx-font-size: 11px;
+    }
+}

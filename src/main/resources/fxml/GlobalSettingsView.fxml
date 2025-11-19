@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.workshoplibrary.controller.GlobalSettingsController"
+            stylesheets="@../css/global-settings.css"
+            prefWidth="800" prefHeight="600">
+
+    <!-- 顶部标题栏 -->
+    <top>
+        <VBox styleClass="header-container">
+            <HBox styleClass="header-bar" alignment="CENTER_LEFT">
+                <FontIcon iconLiteral="fa-cog" iconSize="18" iconColor="#3b82f6"/>
+                <VBox spacing="2">
+                    <Label text="全局设置" styleClass="header-title"/>
+                    <Label text="配置您的阅读体验" styleClass="header-subtitle"/>
+                </VBox>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="保存" onAction="#saveSettings" styleClass="save-button"/>
+                <Button text="重置" onAction="#resetToDefaults" styleClass="save-button"/>
+                <Button text="关闭" onAction="#closeDialog" styleClass="close-button"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <!-- 主要内容区域 -->
+    <center>
+        <TabPane styleClass="settings-tab-pane" tabClosingPolicy="UNAVAILABLE">
+
+            <!-- 阅读界面设置选项卡 -->
+            <Tab styleClass="settings-tab">
+                <!-- 使用graphic属性设置图标，text属性可保留或移除 -->
+                <graphic>
+                    <HBox spacing="5" alignment="CENTER_LEFT">
+                        <FontIcon iconLiteral="fa-book" iconSize="14" iconColor="#3b82f6"/>
+                        <Label text="阅读界面" styleClass="tab-label"/>
+                    </HBox>
+                </graphic>
+                <ScrollPane fitToWidth="true" styleClass="settings-scroll-pane">
+                    <VBox styleClass="settings-container" spacing="20">
+
+                        <!-- 字体设置 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="字体设置" styleClass="group-title"/>
+                            <HBox spacing="15" alignment="CENTER_LEFT">
+                                <VBox spacing="8">
+                                    <Label text="字体大小" styleClass="setting-label"/>
+                                    <Spinner fx:id="fontSizeSpinner" styleClass="setting-spinner"
+                                             editable="true" prefWidth="100"/>
+                                </VBox>
+                                <VBox spacing="8">
+                                    <Label text="字体家族" styleClass="setting-label"/>
+                                    <ComboBox fx:id="fontFamilyComboBox" styleClass="setting-combo"
+                                              prefWidth="150"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+
+                        <!-- 主题设置 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="主题设置" styleClass="group-title"/>
+                            <HBox spacing="15" alignment="CENTER_LEFT">
+                                <VBox spacing="8">
+                                    <Label text="界面主题" styleClass="setting-label"/>
+                                    <ComboBox fx:id="themeComboBox" styleClass="setting-combo"
+                                              prefWidth="120"/>
+                                </VBox>
+                                <VBox spacing="8">
+                                    <Label text="自动滚动" styleClass="setting-label"/>
+                                    <CheckBox fx:id="autoScrollCheckBox" text="启用自动滚动"
+                                              styleClass="setting-checkbox"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+
+                        <!-- 滚动设置 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="滚动设置" styleClass="group-title"/>
+                            <HBox spacing="15" alignment="CENTER_LEFT">
+                                <VBox spacing="8" prefWidth="200">
+                                    <Label text="滚动速度" styleClass="setting-label"/>
+                                    <Slider fx:id="scrollSpeedSlider" styleClass="setting-slider"
+                                            min="0.1" max="3.0" value="1.0"
+                                            showTickLabels="true" showTickMarks="true"/>
+                                    <Label fx:id="scrollSpeedLabel" text="速度: 1.0x"
+                                           styleClass="slider-value-label"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+
+                        <!-- 显示选项 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="显示选项" styleClass="group-title"/>
+                            <VBox spacing="10">
+                                <CheckBox fx:id="showProgressCheckBox" text="显示阅读进度条"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="showPageNumbersCheckBox" text="显示页码"
+                                          styleClass="setting-checkbox"/>
+                            </VBox>
+                        </VBox>
+
+                    </VBox>
+                </ScrollPane>
+            </Tab>
+
+            <!-- 主界面设置选项卡 -->
+            <Tab styleClass="settings-tab">
+                <!-- 使用graphic属性设置图标，text属性可保留或移除 -->
+                <graphic>
+                    <HBox spacing="5" alignment="CENTER_LEFT">
+                        <FontIcon iconLiteral="fa-home" iconSize="14" iconColor="#3b82f6"/>
+                        <Label text="主界面" styleClass="tab-label"/>
+                    </HBox>
+                </graphic>
+                <ScrollPane fitToWidth="true" styleClass="settings-scroll-pane">
+                    <VBox styleClass="settings-container" spacing="20">
+
+                        <!-- 布局设置 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="布局设置" styleClass="group-title"/>
+                            <HBox spacing="15" alignment="CENTER_LEFT">
+                                <VBox spacing="8">
+                                    <Label text="布局模式" styleClass="setting-label"/>
+                                    <ComboBox fx:id="layoutComboBox" styleClass="setting-combo"
+                                              prefWidth="120"/>
+                                </VBox>
+                                <VBox spacing="8">
+                                    <Label text="每页项目数" styleClass="setting-label"/>
+                                    <Spinner fx:id="itemsPerPageSpinner" styleClass="setting-spinner"
+                                             editable="true" prefWidth="100"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+
+                        <!-- 排序和显示 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="排序和显示" styleClass="group-title"/>
+                            <HBox spacing="15" alignment="CENTER_LEFT">
+                                <VBox spacing="8">
+                                    <Label text="排序方式" styleClass="setting-label"/>
+                                    <ComboBox fx:id="sortByComboBox" styleClass="setting-combo"
+                                              prefWidth="120"/>
+                                </VBox>
+                                <VBox spacing="8">
+                                    <Label text="显示选项" styleClass="setting-label"/>
+                                    <CheckBox fx:id="showFavoritesFirstCheckBox" text="收藏优先"
+                                              styleClass="setting-checkbox"/>
+                                    <CheckBox fx:id="compactModeCheckBox" text="紧凑模式"
+                                              styleClass="setting-checkbox"/>
+                                    <CheckBox fx:id="darkModeCheckBox" text="暗黑模式"
+                                              styleClass="setting-checkbox"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+
+                    </VBox>
+                </ScrollPane>
+            </Tab>
+
+            <!-- 云同步设置选项卡 -->
+            <Tab styleClass="settings-tab">
+                <!-- 使用graphic属性设置图标，text属性可保留或移除 -->
+                <graphic>
+                    <HBox spacing="5" alignment="CENTER_LEFT">
+                        <FontIcon iconLiteral="fa-cloud" iconSize="14" iconColor="#3b82f6"/>
+                        <Label text="云同步" styleClass="tab-label"/>
+                    </HBox>
+                </graphic>
+                <ScrollPane fitToWidth="true" styleClass="settings-scroll-pane">
+                    <VBox styleClass="settings-container" spacing="20">
+
+                        <!-- 同步开关 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="同步开关" styleClass="group-title"/>
+                            <VBox spacing="10">
+                                <CheckBox fx:id="autoSyncCheckBox" text="启用自动同步"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="syncOnStartupCheckBox" text="启动时同步"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="syncOnExitCheckBox" text="退出时同步"
+                                          styleClass="setting-checkbox"/>
+                            </VBox>
+                        </VBox>
+
+                        <!-- 同步间隔 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="同步间隔" styleClass="group-title"/>
+                            <HBox spacing="15" alignment="CENTER_LEFT">
+                                <VBox spacing="8" prefWidth="200">
+                                    <Label text="同步频率（分钟）" styleClass="setting-label"/>
+                                    <Spinner fx:id="syncIntervalSpinner" styleClass="setting-spinner"
+                                             editable="true" prefWidth="100"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+
+                        <!-- 同步内容 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="同步内容" styleClass="group-title"/>
+                            <VBox spacing="10">
+                                <CheckBox fx:id="syncReadingProgressCheckBox" text="同步阅读进度"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="syncBookmarksCheckBox" text="同步书签"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="syncAnnotationsCheckBox" text="同步注释"
+                                          styleClass="setting-checkbox"/>
+                            </VBox>
+                        </VBox>
+
+                    </VBox>
+                </ScrollPane>
+            </Tab>
+
+            <!-- 备份设置选项卡 -->
+            <Tab styleClass="settings-tab">
+                <!-- 使用graphic属性设置图标，text属性可保留或移除 -->
+                <graphic>
+                    <HBox spacing="5" alignment="CENTER_LEFT">
+                        <FontIcon iconLiteral="fa-clone" iconSize="14" iconColor="#3b82f6"/>
+                        <Label text="备份" styleClass="tab-label"/>
+                    </HBox>
+                </graphic>
+                <ScrollPane fitToWidth="true" styleClass="settings-scroll-pane">
+                    <VBox styleClass="settings-container" spacing="20">
+
+                        <!-- 备份开关 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="备份开关" styleClass="group-title"/>
+                            <VBox spacing="10">
+                                <CheckBox fx:id="autoBackupCheckBox" text="启用自动备份"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="backupToCloudCheckBox" text="备份到云端"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="backupToLocalCheckBox" text="备份到本地"
+                                          styleClass="setting-checkbox"/>
+                                <CheckBox fx:id="encryptBackupCheckBox" text="加密备份"
+                                          styleClass="setting-checkbox"/>
+                            </VBox>
+                        </VBox>
+
+                        <!-- 备份设置 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="备份设置" styleClass="group-title"/>
+                            <HBox spacing="15" alignment="CENTER_LEFT">
+                                <VBox spacing="8">
+                                    <Label text="备份间隔（小时）" styleClass="setting-label"/>
+                                    <Spinner fx:id="backupIntervalSpinner" styleClass="setting-spinner"
+                                             editable="true" prefWidth="100"/>
+                                </VBox>
+                                <VBox spacing="8">
+                                    <Label text="最大备份数" styleClass="setting-label"/>
+                                    <Spinner fx:id="maxBackupsSpinner" styleClass="setting-spinner"
+                                             editable="true" prefWidth="100"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+
+                        <!-- 备份位置 -->
+                        <VBox styleClass="settings-group">
+                            <Label text="备份位置" styleClass="group-title"/>
+                            <HBox spacing="10" alignment="CENTER_LEFT">
+                                <TextField fx:id="backupLocationTextField" styleClass="setting-textfield"
+                                           prefWidth="300" promptText="选择备份目录..."/>
+                                <Button text="浏览..." onAction="#browseBackupLocation"
+                                        styleClass="browse-button"/>
+                            </HBox>
+                        </VBox>
+
+                    </VBox>
+                </ScrollPane>
+            </Tab>
+
+        </TabPane>
+    </center>
+
+    <!-- 底部状态栏 -->
+    <bottom>
+        <HBox styleClass="status-bar" spacing="10" alignment="CENTER_LEFT">
+            <Label fx:id="statusLabel" text="就绪" styleClass="status-label"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label text="设置将在重启后生效" styleClass="hint-label"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

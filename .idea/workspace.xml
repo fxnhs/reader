@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4e8121a5-aab5-4e0a-b169-56bedc6533b1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/AndroidProjectSystem.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/92c0878e-1a19-428a-a524-f68291f51fdb.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/92c0878e-1a19-428a-a524-f68291f51fdb/storage_v2/_src_/schema/main.uQUzAA.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/f0ae8f65-180a-4690-9b02-bb07337f021a.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/f0ae8f65-180a-4690-9b02-bb07337f021a/storage_v2/_src_/schema/information_schema.FNRwLQ.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/f0ae8f65-180a-4690-9b02-bb07337f021a/storage_v2/_src_/schema/mysql.osA4Bg.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/f0ae8f65-180a-4690-9b02-bb07337f021a/storage_v2/_src_/schema/performance_schema.kIw0nw.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/f0ae8f65-180a-4690-9b02-bb07337f021a/storage_v2/_src_/schema/sys.zb4BAA.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/deviceManager.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/reader.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dependency-reduced-pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/placeholder.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myJNI.o" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/Exception/ApiException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/Exception/collectionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/Launcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/common/ApiResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/component/ComboBoxItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/component/EmptyStateComponent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/component/EpubTocPanel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/component/ModernBookCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/component/ThreadServiceRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/config/GlobalSettings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/controller/GlobalSettingsController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/controller/MainController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/controller/MetadataViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/controller/ReaderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/dao/BookDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/dao/impl/BookDaoImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/database/DatabaseManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/dto/AppBackupRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/dto/AppSyncRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/dto/DeviceRegistrationRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/dto/GroupInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/factory/ReaderFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/model/Collection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/model/DeviceInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/model/ReaderState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/model/type/BackupType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/model/type/DeviceType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/reader/BookReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/reader/impl/PdfBookReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/reader/impl/TextBookReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/reader/impl/UnifiedEpubReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/service/BaseApiService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/service/Impl/CloudSyncService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/service/Impl/DeviceService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/workshoplibrary/service/Impl/GroupService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/native-image/filter-file.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/native-image/jni-config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/native-image/predefined-classes-config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/native-image/proxy-config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/native-image/reflect-config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/native-image/resource-config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/native-image/serialization-config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/css/dark-modern-reader.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/css/global-settings.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/css/metadata.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/css/modern-main.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/css/modern-reader.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/fxml/GlobalSettingsView.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/fxml/MainView.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/fxml/MetadataView.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/fxml/ReaderView.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/images/OIP-C.jpg" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand />
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Exception" />
+        <option value="FxmlFile" />
+        <option value="CSS File" />
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="34jxYO5vuKBqqfVLoxwMED4VoEA" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Launcher.executor&quot;: &quot;Debug&quot;,
+    &quot;Maven.Workshop-Library [com.gluonhq:gluonfx-maven-plugin:1.0.23:build].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [com.gluonhq:gluonfx-maven-plugin:1.0.23:compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [com.gluonhq:gluonfx-maven-plugin:1.0.27:runagent].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-assembly-plugin:2.4:assembly].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-assembly-plugin:2.4:directory].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-clean-plugin:2.5:clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-dependency-plugin:3.6.0:copy-dependencies].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-dependency-plugin:3.6.0:tree].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.apache.maven.plugins:maven-jar-plugin:3.4.1:jar].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Workshop-Library [org.projectlombok:lombok-maven-plugin:1.18.20.0:delombok].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;android.gradle.sync.needed&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;extract.method.default.visibility&quot;: &quot;private&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Develop Software/Test/Workshop-Library&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.CommitDialog&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;sqlite&quot;,
+      &quot;mysql_aurora&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Develop Software\Test\Workshop-Library\src\main\resources\images" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Develop Software\Test\Workshop-Library\images" />
+      <recent name="C:\Develop Software\Test\Workshop-Library\src\main\java\com\example\workshoplibrary" />
+      <recent name="C:\Develop Software\Test\Workshop-Library\src\main\resources\fxml" />
+      <recent name="C:\Develop Software\Test\Workshop-Library" />
+      <recent name="C:\Develop Software\Test\Workshop-Library\src\main\resources\com\example\workshoplibrary" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Launcher" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.workshoplibrary.Launcher" />
+      <module name="Workshop-Library" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.workshoplibrary.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Launcher" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4e8121a5-aab5-4e0a-b169-56bedc6533b1" name="Changes" comment="" />
+      <created>1761740829702</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761740829702</updated>
+      <workItem from="1761740830716" duration="7662000" />
+      <workItem from="1761751483544" duration="438000" />
+      <workItem from="1761752015764" duration="383000" />
+      <workItem from="1761784021295" duration="657000" />
+      <workItem from="1761785947390" duration="3301000" />
+      <workItem from="1761825471356" duration="145000" />
+      <workItem from="1761826054880" duration="44000" />
+      <workItem from="1761836274778" duration="1430000" />
+      <workItem from="1761866597148" duration="10016000" />
+      <workItem from="1761878992313" duration="39218000" />
+      <workItem from="1761925057037" duration="990000" />
+      <workItem from="1761957155407" duration="8197000" />
+      <workItem from="1761965490039" duration="9354000" />
+      <workItem from="1761977900887" duration="18486000" />
+      <workItem from="1762000525200" duration="300000" />
+      <workItem from="1762000882674" duration="7966000" />
+      <workItem from="1762040260305" duration="783000" />
+      <workItem from="1762041061131" duration="4921000" />
+      <workItem from="1762048884075" duration="5192000" />
+      <workItem from="1762054417574" duration="21028000" />
+      <workItem from="1762078175523" duration="5330000" />
+      <workItem from="1762096325182" duration="24000" />
+      <workItem from="1762129035363" duration="3262000" />
+      <workItem from="1762132586910" duration="116000" />
+      <workItem from="1762132731356" duration="1892000" />
+      <workItem from="1762137025095" duration="7973000" />
+      <workItem from="1762153171468" duration="8578000" />
+      <workItem from="1762163068719" duration="11982000" />
+      <workItem from="1762179495973" duration="597000" />
+      <workItem from="1762216260126" duration="13674000" />
+      <workItem from="1762247881455" duration="12990000" />
+      <workItem from="1762304250547" duration="5707000" />
+      <workItem from="1762314010792" duration="3652000" />
+      <workItem from="1762320398262" duration="8081000" />
+      <workItem from="1762330316762" duration="19898000" />
+      <workItem from="1762388166383" duration="9443000" />
+      <workItem from="1762397902469" duration="1534000" />
+      <workItem from="1762399677704" duration="10906000" />
+      <workItem from="1762411964813" duration="3615000" />
+      <workItem from="1762415630934" duration="12063000" />
+      <workItem from="1762437109618" duration="635000" />
+      <workItem from="1762437766695" duration="4975000" />
+      <workItem from="1762469690659" duration="27702000" />
+      <workItem from="1762503036095" duration="31000" />
+      <workItem from="1762503086575" duration="3275000" />
+      <workItem from="1762507238256" duration="229000" />
+      <workItem from="1762507505296" duration="244000" />
+      <workItem from="1762508068786" duration="1842000" />
+      <workItem from="1762510209013" duration="568000" />
+      <workItem from="1762510833120" duration="278000" />
+      <workItem from="1762511150167" duration="28000" />
+      <workItem from="1762520229687" duration="1524000" />
+      <workItem from="1762581682924" duration="4493000" />
+      <workItem from="1762586502126" duration="13057000" />
+      <workItem from="1762604760909" duration="7616000" />
+      <workItem from="1762648506972" duration="1297000" />
+      <workItem from="1762649841978" duration="22400000" />
+      <workItem from="1762755564645" duration="27916000" />
+      <workItem from="1762822049081" duration="4439000" />
+      <workItem from="1762827191001" duration="14138000" />
+      <workItem from="1762843162044" duration="8904000" />
+      <workItem from="1762852390063" duration="9597000" />
+      <workItem from="1762863981661" duration="968000" />
+      <workItem from="1762865153361" duration="11634000" />
+      <workItem from="1762904791264" duration="11264000" />
+      <workItem from="1762918281527" duration="23713000" />
+      <workItem from="1762947743325" duration="9051000" />
+      <workItem from="1762959516747" duration="841000" />
+      <workItem from="1762961777349" duration="159000" />
+      <workItem from="1762962559296" duration="5887000" />
+      <workItem from="1762987263798" duration="4264000" />
+      <workItem from="1763020311728" duration="11000" />
+      <workItem from="1763339368181" duration="3619000" />
+      <workItem from="1763374188640" duration="11000" />
+      <workItem from="1763374266475" duration="3683000" />
+      <workItem from="1763451880053" duration="7840000" />
+      <workItem from="1763516192228" duration="30000" />
+      <workItem from="1763523098236" duration="7475000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <watches-manager>
+      <configuration name="Application">
+        <watch expression="spineReferences.get(0)" />
+        <watch expression="currentImage" />
+        <watch expression="spineReferences.get(0).resource" />
+        <watch expression="doc" />
+        <watch expression="batchElements.get(0)" />
+        <watch expression="epubBook.tableOfContents.tocReferences.get(2).resource" />
+        <watch expression="epubBook.tableOfContents.tocReferences.get(2).resource" language="JAVA" />
+        <watch expression="((FutureTask)allElements.get(0)).state" custom="java.util.concurrent.FutureTask" />
+      </configuration>
+    </watches-manager>
+  </component>
+</project>

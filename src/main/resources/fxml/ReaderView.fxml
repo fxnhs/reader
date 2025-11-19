@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import com.example.workshoplibrary.component.EpubTocPanel?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.workshoplibrary.controller.ReaderController"
+            stylesheets="@../css/modern-reader.css"
+            styleClass="modern-reader-container">
+
+    <!-- 现代化顶部工具栏 -->
+    <top>
+        <VBox styleClass="modern-toolbar-container">
+            <!-- 主工具栏 -->
+            <ToolBar styleClass="modern-toolbar">
+                <Button text="← 返回" onAction="#goBack" styleClass="icon-button"/>
+                <Separator orientation="VERTICAL" styleClass="toolbar-separator"/>
+
+                <!-- 阅读控制组 -->
+                <HBox spacing="4" styleClass="button-group">
+                    <Button text="◀◀" onAction="#previousPage" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="上一页"/>
+                        </tooltip>
+                    </Button>
+                    <Button text="▶▶" onAction="#nextPage" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="下一页"/>
+                        </tooltip>
+                    </Button>
+                </HBox>
+
+                <Separator orientation="VERTICAL" styleClass="toolbar-separator"/>
+
+                <!-- 页面导航 -->
+                <HBox spacing="6" alignment="CENTER" styleClass="page-navigation-group">
+                    <Label text="页码" styleClass="toolbar-label"/>
+                    <TextField fx:id="pageField" prefWidth="60" styleClass="modern-text-field"
+                               onAction="#goToPage" promptText="页码"/>
+                    <Label text="/" styleClass="toolbar-label"/>
+                    <Label fx:id="totalPagesLabel" text="0" styleClass="toolbar-label"/>
+                </HBox>
+
+                <Separator orientation="VERTICAL" styleClass="toolbar-separator"/>
+
+                <!-- 缩放控制 -->
+                <HBox spacing="4" alignment="CENTER" styleClass="zoom-control-group">
+                    <Button text="−" onAction="#zoomOut" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="缩小"/>
+                        </tooltip>
+                    </Button>
+                    <Label fx:id="zoomLabel" text="100%" styleClass="zoom-label"/>
+                    <Button text="+" onAction="#zoomIn" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="放大"/>
+                        </tooltip>
+                    </Button>
+                    <Button text="↻" onAction="#resetZoom" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="重置缩放"/>
+                        </tooltip>
+                    </Button>
+                    <Button text="⤡" onAction="#fitToScreen" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="适应屏幕"/>
+                        </tooltip>
+                    </Button>
+                </HBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <!-- 右侧功能组 -->
+                <HBox spacing="6" alignment="CENTER_RIGHT" styleClass="utility-button-group">
+                    <Button text="⛶" onAction="#toggleCompactMode" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="紧凑模式"/>
+                        </tooltip>
+                    </Button>
+                    <Button onAction="#toggleFavorite" styleClass="icon-button">
+                        <graphic>
+                            <FontIcon iconLiteral="fa-star-o"/>
+                        </graphic>
+                        <tooltip>
+                            <Tooltip text="收藏"/>
+                        </tooltip>
+                    </Button>
+                    <Button text="📜 自动滚动" onAction="#toggleAutoScroll" styleClass="toolbar-button"/>
+                    <Button text="+" onAction="#increaseScrollSpeed" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="加速滚动"/>
+                        </tooltip>
+                    </Button>
+                    <Button text="-" onAction="#decreaseScrollSpeed" styleClass="icon-button">
+                        <tooltip>
+                            <Tooltip text="减缓滚动"/>
+                        </tooltip>
+                    </Button>
+                </HBox>
+            </ToolBar>
+
+            <!-- 二级工具栏（进度和状态） -->
+            <ToolBar styleClass="modern-toolbar">
+                <HBox spacing="15" alignment="CENTER_LEFT">
+                    <!-- 进度显示 -->
+                    <HBox spacing="8" alignment="CENTER">
+                        <Label text="进度:" styleClass="toolbar-label"/>
+                        <ProgressBar fx:id="progressBar" prefWidth="120" styleClass="modern-progress-bar"/>
+                        <Label fx:id="progressLabel" text="0%" styleClass="progress-label"/>
+                    </HBox>
+
+                    <Separator orientation="VERTICAL" styleClass="toolbar-separator"/>
+
+                    <!-- 书籍信息 -->
+                    <Label fx:id="bookTitleLabel" text="书籍标题" styleClass="book-title-label">
+                        <tooltip>
+                            <Tooltip text="当前阅读的书籍标题"/>
+                        </tooltip>
+                    </Label>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <!-- 状态信息 -->
+                    <Label fx:id="statusLabel" text="就绪" styleClass="status-label-subtle"/>
+                </HBox>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <!-- 现代化中心阅读区域 -->
+    <center>
+        <StackPane styleClass="modern-content-container">
+            <!-- 主内容区域 -->
+            <StackPane fx:id="contentPane" styleClass="modern-content-pane">
+                <VBox alignment="CENTER" spacing="20" styleClass="loading-container">
+                    <Label text="📖" styleClass="loading-icon"/>
+                    <Label text="加载中..." styleClass="loading-text"/>
+                    <ProgressIndicator styleClass="modern-progress-indicator"/>
+                </VBox>
+            </StackPane>
+        </StackPane>
+    </center>
+
+    <!-- 现代化底部状态栏 -->
+    <bottom>
+        <HBox styleClass="modern-status-bar">
+            <HBox spacing="15" alignment="CENTER_LEFT">
+                <Label fx:id="fileInfoLabel" text="文件信息" styleClass="status-info-label"/>
+                <Separator orientation="VERTICAL" styleClass="status-separator"/>
+                <Label text="阅读器 v1.0" styleClass="version-label"/>
+            </HBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <HBox spacing="10" alignment="CENTER_RIGHT">
+                <Label text="🕒" styleClass="status-icon"/>
+                <Label fx:id="readingTimeLabel" text="0分钟" styleClass="reading-time-label"/>
+            </HBox>
+        </HBox>
+    </bottom>
+
+</BorderPane>

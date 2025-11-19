@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.collections.FXCollections?>
+
+<?import java.lang.String?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<VBox xmlns="http://javafx.com/javafx/11.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.workshoplibrary.controller.MainController"
+      stylesheets="@../css/modern-main.css"
+>
+
+    <!-- 顶部应用栏 -->
+    <HBox styleClass="toolbar" spacing="20">
+        <!-- 应用标题和Logo -->
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <FontIcon iconLiteral="fa-book" iconSize="18" iconColor="#3b82f6"/>
+            <VBox spacing="2">
+                <Label text="书间" style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #1f2937;"/>
+                <Label text="读书使人快乐" style="-fx-text-fill: #6b7280; -fx-font-size: 12;"/>
+            </VBox>
+        </HBox>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <!-- 搜索区域 -->
+        <HBox fx:id="searchContainer" styleClass="search-container">
+            <TextField fx:id="searchField" promptText="搜索书籍、作者或关键词..."
+                       styleClass="search-field" HBox.hgrow="ALWAYS"/>
+            <Button styleClass="search-button" onAction="#searchBooks">
+                <graphic>
+                    <FontIcon iconLiteral="fa-search" iconColor="#3b82f6"/>
+                </graphic>
+            </Button>
+        </HBox>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <!-- 操作按钮组 -->
+        <HBox spacing="8" alignment="CENTER_RIGHT">
+        <!-- 新增备份下拉列表 -->
+            <ComboBox fx:id="backupComboBox" styleClass="backup-combo" prefWidth="140"/>
+
+            <Button text="导入" styleClass="toolbar-button" onAction="#importBook">
+                <graphic>
+                    <FontIcon iconLiteral="fa-download" iconSize="18" iconColor="#3b82f6"/>
+                </graphic>
+            </Button>
+            <Button text="统计" styleClass="toolbar-button" onAction="#showStatisticsDialog">
+                <graphic>
+                    <FontIcon iconLiteral="fa-bar-chart" iconColor="#3b82f6"/>
+                </graphic>
+            </Button>
+            <Button text="设置" onAction="#openGlobalSettings" styleClass="toolbar-button">
+                <graphic>
+                    <FontIcon iconLiteral="fa-gear" iconColor="#3b82f6"/>
+                </graphic>
+            </Button>
+        </HBox>
+    </HBox>
+
+    <!-- === 紧凑型筛选工具栏 === -->
+    <HBox styleClass="compact-filter-bar" alignment="CENTER_LEFT">
+
+        <!-- 左侧筛选控件 -->
+        <HBox styleClass="filter-controls-compact" alignment="CENTER_LEFT">
+            <Label text="筛选" styleClass="compact-label"/>
+
+            <ComboBox fx:id="filterComboBox" styleClass="compact-combo" prefWidth="110">
+                <items>
+                    <FXCollections fx:factory="observableArrayList">
+                        <String fx:value="全部书籍"/>
+                        <String fx:value="PDF文档"/>
+                        <String fx:value="EPUB电子书"/>
+                        <String fx:value="文本文件"/>
+                        <String fx:value="图片漫画"/>
+                        <String fx:value="我的收藏"/>
+                        <String fx:value="最近阅读"/>
+                    </FXCollections>
+                </items>
+            </ComboBox>
+
+            <Label text="排序" styleClass="compact-label" style="-fx-padding: 0 8 0 12;"/>
+
+            <ComboBox fx:id="sortComboBox" styleClass="compact-combo" prefWidth="100">
+                <items>
+                    <FXCollections fx:factory="observableArrayList">
+                        <String fx:value="最近添加"/>
+                        <String fx:value="最近阅读"/>
+                        <String fx:value="标题 A-Z"/>
+                        <String fx:value="作者 A-Z"/>
+                        <String fx:value="文件大小"/>
+                    </FXCollections>
+                </items>
+            </ComboBox>
+
+            <!-- 快速操作按钮 -->
+            <Button text="刷新" styleClass="compact-button" onAction="#loadBooks"/>
+            <Button text="重置" styleClass="compact-button" onAction="#resetFilters"/>
+        </HBox>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <!-- 右侧统计信息 -->
+        <HBox spacing="8" alignment="CENTER_RIGHT">
+            <Label fx:id="bookCountLabel" styleClass="compact-stats"/>
+            <Separator orientation="VERTICAL" prefHeight="12"/>
+            <Label fx:id="filterStatsLabel" styleClass="compact-stats" text="筛选: 0"/>
+        </HBox>
+    </HBox>
+
+
+    <!-- 导入进度条（默认隐藏） -->
+    <VBox fx:id="importProgressContainer" styleClass="import-progress" visible="false" managed="false" spacing="8">
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <ProgressBar fx:id="importProgressBar" prefWidth="200" styleClass="progress-bar-container"/>
+            <Label fx:id="importProgressLabel" styleClass="status-text"/>
+            <Button text="取消" styleClass="action-button" style="-fx-font-size: 11;"/>
+        </HBox>
+    </VBox>
+
+    <!-- === 主内容区域（支持居中显示） === -->
+    <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" styleClass="scroll-pane-centered">
+        <StackPane fx:id="contentStackPane" VBox.vgrow="ALWAYS">
+
+            <!-- 网格内容（有数据时显示） -->
+            <GridPane fx:id="booksGrid" styleClass="centered-grid" hgap="16" vgap="16"
+                      visible="false" managed="false">
+                <!-- 书籍卡片将通过代码动态添加 -->
+            </GridPane>
+
+            <!-- 空状态内容（无数据时显示） -->
+            <VBox fx:id="emptyStateContainer" styleClass="enhanced-empty-state" alignment="CENTER">
+                <!-- 空状态内容通过代码动态设置 -->
+            </VBox>
+        </StackPane>
+    </ScrollPane>
+
+    <!-- 底部状态栏 -->
+    <HBox styleClass="status-bar" spacing="20" alignment="CENTER_LEFT">
+        <Label fx:id="statusLabel" text="就绪" styleClass="status-text"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label text="v1.0.0" styleClass="status-text"/>
+    </HBox>
+</VBox>
